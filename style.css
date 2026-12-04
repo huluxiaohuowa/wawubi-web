@@ -3,7 +3,7 @@
  * axes: light/grotesk-sans/chromatic-green · posture: restrained · job: try and download WA Wubi · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · lighter hierarchy and distinct composition and keyboard surfaces. */
 /* Hallmark · dismissed 77 · the workbench is a separate named region in the hero, with the features and install below. */
-@import url("./tokens.css?v=4");
+@import url("./tokens.css?v=3");
 @import url("./base.css?v=2");
 
 .shell {
@@ -52,9 +52,110 @@ nav a:hover, .footer > a:last-child:hover {
 }
 
 .hero {
+  position: relative;
+  isolation: isolate;
   display: grid;
   gap: var(--space-2xl);
   padding-block: var(--space-2xl) var(--space-3xl);
+}
+.hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: calc(-1 * var(--space-3xl)) -12% 0;
+  pointer-events: none;
+  content: "";
+  background:
+    linear-gradient(var(--color-grid) 1px, transparent 1px) 0 0 / 48px 48px,
+    linear-gradient(90deg, var(--color-grid) 1px, transparent 1px) 0 0 / 48px 48px;
+  mask-image: linear-gradient(transparent, var(--color-ink) 16%, var(--color-ink) 70%, transparent);
+}
+.hero-motion {
+  position: absolute;
+  z-index: -1;
+  inset: calc(-1 * var(--space-xl)) calc(-1 * var(--gutter)) 0;
+  overflow: clip;
+  pointer-events: none;
+  mask-image:
+    linear-gradient(90deg, transparent, var(--color-ink) 8%, var(--color-ink) 92%, transparent),
+    linear-gradient(transparent, var(--color-ink) 14%, var(--color-ink) 88%, transparent);
+  mask-composite: intersect;
+}
+.motion-wash {
+  position: absolute;
+  width: 82%;
+  height: 86%;
+  background: radial-gradient(ellipse closest-side, var(--wash), transparent);
+  animation: background-breathe var(--tempo) ease-in-out infinite alternate;
+  animation-delay: var(--phase);
+}
+.motion-wash-jade {
+  --wash: var(--color-wash-jade);
+  --tempo: 7s;
+  --phase: -1.8s;
+  --drift-x: 45%;
+  --drift-y: -18%;
+  inset: 8% auto auto -15%;
+}
+.motion-wash-blue {
+  --wash: var(--color-wash-blue);
+  --tempo: 8.5s;
+  --phase: -3.1s;
+  --drift-x: -45%;
+  --drift-y: 21%;
+  inset: -20% -15% auto auto;
+}
+.motion-wash-gold {
+  --wash: var(--color-wash-gold);
+  --tempo: 10s;
+  --phase: -3.8s;
+  --drift-x: -36%;
+  --drift-y: 27%;
+  inset: -22% 20% auto auto;
+}
+.motion-track {
+  position: absolute;
+  width: clamp(96px, 20vw, 304px);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--track), transparent);
+}
+.motion-track-left {
+  --track: var(--color-track-jade);
+  --pulse: var(--color-pulse-jade);
+  top: 32%;
+  left: 0;
+}
+.motion-track-right {
+  --track: var(--color-track-gold);
+  --pulse: var(--color-pulse-gold);
+  top: 26%;
+  right: -2%;
+  transform: rotate(-29deg);
+}
+.motion-track::after {
+  position: absolute;
+  inset: -1px 0 auto;
+  height: 3px;
+  content: "";
+  background: linear-gradient(90deg, transparent 37%, var(--pulse) 49%, transparent 52%);
+  animation: stroke-pass 7s linear infinite;
+}
+.motion-track-right::after {
+  animation-delay: -3s;
+  animation-duration: 9s;
+  animation-direction: reverse;
+}
+.hero:not([data-motion="playing"]) .motion-wash,
+.hero:not([data-motion="playing"]) .motion-track::after {
+  animation-play-state: paused;
+}
+@keyframes background-breathe {
+  from { opacity: .72; transform: none; }
+  to { opacity: 1; transform: translate(var(--drift-x), var(--drift-y)); }
+}
+@keyframes stroke-pass {
+  0% { opacity: 0; transform: translateX(-47%); }
+  12%, 88% { opacity: 1; }
+  100% { opacity: 0; transform: translateX(50%); }
 }
 .intro {
   display: grid;
@@ -98,7 +199,7 @@ nav a:hover, .footer > a:last-child:hover {
   border-radius: var(--radius-card);
   background: var(--color-field);
   color: var(--color-field-ink);
-  box-shadow: 0 12px 32px -16px var(--color-stage-shadow);
+  box-shadow: 0 20px 44px -24px var(--color-stage-shadow);
   color-scheme: light;
 }
 .motion-ready .stage { animation: stage-arrive var(--dur-long) var(--ease-out); }
@@ -371,4 +472,5 @@ nav a:hover, .footer > a:last-child:hover {
   html { scroll-behavior: auto; }
   .motion-ready .stage, [data-playing] .choice[data-active], .typed[data-commit] { animation: none; }
   .primary, .key { transition: none; }
+  .motion-wash, .motion-track::after { animation: none; }
 }
