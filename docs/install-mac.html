@@ -9,19 +9,52 @@
 <link rel="icon" href="/favicon.ico?v=20261119" sizes="any">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon-wa-wubi.png?v=20261119">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261119">
-<link rel="stylesheet" href="/style.css?v=site-9">
+<link rel="stylesheet" href="../wa-family.css?v=2">
+<script src="../wa-family.js?v=2"></script>
+<link rel="stylesheet" href="/style.css?v=site-10">
 <link rel="stylesheet" href="/stories.css?v=2">
-<link rel="stylesheet" href="/site.css?v=2">
+<link rel="stylesheet" href="/site.css?v=3">
 <title>安装 Mac 版 · WA 五笔</title>
 <script src="/docs.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">跳到正文</a>
-<header class="shell masthead"><a href="/" class="wordmark"><img src="/logo.png" width="36" height="36" alt=""> WA 五笔</a>
-<nav aria-label="主导航"><a href="/">首页</a>
-<a href="/docs/" aria-current="page">文档</a><a href="/themes.html">主题</a><a href="/download.html">下载</a><a href="/about.html">关于</a>
-</nav>
+<header class="wa-header">
+  <div class="wa-header__inner">
+    <a class="wa-brand" href="/"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></a>
+    <nav class="wa-nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+    <div class="wa-header-tools">
+      <button class="wa-menu-toggle" type="button" data-wa-menu-toggle aria-expanded="false" aria-controls="wa-drawer" aria-label="打开导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
 </header>
+
+<div class="wa-drawer" id="wa-drawer" data-wa-drawer role="dialog" aria-modal="true" aria-label="站点导航">
+  <div class="wa-drawer__backdrop"></div>
+  <div class="wa-drawer__panel">
+    <div class="wa-drawer__head">
+      <span class="wa-brand"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></span>
+      <button class="wa-drawer__close" type="button" data-wa-drawer-close aria-label="关闭导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav class="wa-drawer__nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+  </div>
+</div>
 <main class="shell docs-layout" id="main-content">
 <aside class="docs-sidebar">
 <details class="docs-nav" open>
@@ -73,7 +106,7 @@
 </aside>
 <article class="doc-article">
 <header>
-<h1>安装 Mac 版
+<h1 class="wa-reveal">安装 Mac 版
 </h1>
 <p class="doc-lead">从 DMG 安装输入法，为当前账号添加输入源。
 </p>
@@ -87,7 +120,7 @@
 </nav>
 </details>
 <section id="section-1">
-<h2>下载安装
+<h2 class="wa-reveal">下载安装
 </h2>
 <ol>
 <li>前往 <a href="/download.html#mac">下载页</a> 获取 Mac 版 DMG。
@@ -100,7 +133,7 @@
 </section>
 <figure class="doc-operation"><a href="/images/docs/mac-installer.webp" aria-label="查看大图：安装 WA 五笔窗口，右下角是安装按钮"><img src="/images/docs/mac-installer.webp" alt="安装 WA 五笔窗口，右下角是安装按钮" width="870" height="510" loading="lazy" decoding="async"></a><figcaption>步骤 1：打开安装器，点击「安装」，按系统提示授权 · 点击图片查看大图</figcaption></figure>
 <section id="section-2">
-<h2>添加输入源
+<h2 class="wa-reveal">添加输入源
 </h2>
 <ol>
 <li>打开「系统设置 → 键盘 → 文本输入 → 编辑」。
@@ -113,19 +146,19 @@
 </section>
 <figure class="doc-operation"><a href="/images/docs/mac-input-sources.webp" aria-label="查看大图：macOS 输入源列表中的 WA 五笔"><img src="/images/docs/mac-input-sources.webp" alt="macOS 输入源列表中的 WA 五笔" width="1280" height="1124" loading="lazy" decoding="async"></a><figcaption>步骤 2：添加后，左侧输入源列表应出现「WA 五笔」。图中为英文版 macOS，中文版入口为「系统设置 → 键盘 → 文本输入 → 编辑」 · 点击图片查看大图</figcaption></figure>
 <section id="section-3">
-<h2>列表中暂时找不到
+<h2 class="wa-reveal">列表中暂时找不到
 </h2>
 <p>首次安装后，如果「简体中文」列表没有刷新，保存正在进行的工作，注销后重新登录，再回到系统设置添加输入源。
 </p>
 </section>
 <section id="section-4">
-<h2>开始输入
+<h2 class="wa-reveal">开始输入
 </h2>
 <p>在一个普通文本框中输入 <code>ggtt</code>，用空格选择「五笔」。然后查看 <a href="first-input.html">第一次输入</a>，熟悉选字、翻页和中英切换。
 </p>
 </section>
 <section id="uninstall">
-<h2>卸载 WA 五笔</h2>
+<h2 class="wa-reveal">卸载 WA 五笔</h2>
 <p>可在输入法菜单打开「关于 WA 五笔」，点击「卸载 WA 五笔」。系统级安装可能需要管理员授权。卸载会保留用户词库、设置和 iCloud 数据。</p>
 </section>
 <nav class="doc-pagination" aria-label="前后文档"><a href="/docs/"><span>上一篇</span>从第一次输入开始</a><a href="/docs/install-ios.html"><span>下一篇</span>添加 iOS 键盘</a></nav>

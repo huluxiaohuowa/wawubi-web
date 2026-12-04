@@ -9,19 +9,52 @@
 <link rel="icon" href="/favicon.ico?v=20261119" sizes="any">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon-wa-wubi.png?v=20261119">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261119">
-<link rel="stylesheet" href="/style.css?v=site-9">
+<link rel="stylesheet" href="../wa-family.css?v=2">
+<script src="../wa-family.js?v=2"></script>
+<link rel="stylesheet" href="/style.css?v=site-10">
 <link rel="stylesheet" href="/stories.css?v=2">
-<link rel="stylesheet" href="/site.css?v=2">
+<link rel="stylesheet" href="/site.css?v=3">
 <title>导入与在线词库 · WA 五笔</title>
 <script src="/docs.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">跳到正文</a>
-<header class="shell masthead"><a href="/" class="wordmark"><img src="/logo.png" width="36" height="36" alt=""> WA 五笔</a>
-<nav aria-label="主导航"><a href="/">首页</a>
-<a href="/docs/" aria-current="page">文档</a><a href="/themes.html">主题</a><a href="/download.html">下载</a><a href="/about.html">关于</a>
-</nav>
+<header class="wa-header">
+  <div class="wa-header__inner">
+    <a class="wa-brand" href="/"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></a>
+    <nav class="wa-nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+    <div class="wa-header-tools">
+      <button class="wa-menu-toggle" type="button" data-wa-menu-toggle aria-expanded="false" aria-controls="wa-drawer" aria-label="打开导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
 </header>
+
+<div class="wa-drawer" id="wa-drawer" data-wa-drawer role="dialog" aria-modal="true" aria-label="站点导航">
+  <div class="wa-drawer__backdrop"></div>
+  <div class="wa-drawer__panel">
+    <div class="wa-drawer__head">
+      <span class="wa-brand"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></span>
+      <button class="wa-drawer__close" type="button" data-wa-drawer-close aria-label="关闭导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav class="wa-drawer__nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+  </div>
+</div>
 <main class="shell docs-layout" id="main-content">
 <aside class="docs-sidebar">
 <details class="docs-nav" open>
@@ -73,7 +106,7 @@
 </aside>
 <article class="doc-article">
 <header>
-<h1>导入与在线词库
+<h1 class="wa-reveal">导入与在线词库
 </h1>
 <p class="doc-lead">选择专业词库、导入自己的词表，并理解编码与重复项的处理。
 </p>
@@ -87,7 +120,7 @@
 </nav>
 </details>
 <section id="section-1">
-<h2>在线安装
+<h2 class="wa-reveal">在线安装
 </h2>
 <ol>
 <li>打开「设置 → 词库 → 在线词库」。
@@ -102,7 +135,7 @@
 </section>
 <figure class="doc-operation"><a href="/images/docs/lexicon-overview.webp" aria-label="查看大图：词库设置中的导入词库按钮及已安装的示例词库"><img src="/images/docs/lexicon-overview.webp" alt="词库设置中的导入词库按钮及已安装的示例词库" width="1468" height="1142" loading="lazy" decoding="async"></a><figcaption>打开「设置 → 词库」：顶部导入文件，下方管理已安装词库和在线词库 · 点击图片查看大图</figcaption></figure>
 <section id="section-2">
-<h2>导入本地词库
+<h2 class="wa-reveal">导入本地词库
 </h2>
 <ol><li>点击「导入词库…」，选择准备好的文件。</li><li>点击「导入」，等待处理完成。</li><li>查看导入与跳过数量，再确认词库出现在「已安装」中。示例文件包含「五笔」与「输入法」两条词。</li></ol>
 <figure class="doc-operation"><a href="/images/docs/lexicon-file.webp" aria-label="查看大图：选中五笔常用词 TSV 文件，右下角是导入按钮"><img src="/images/docs/lexicon-file.webp" alt="选中五笔常用词 TSV 文件，右下角是导入按钮" width="1366" height="998" loading="lazy" decoding="async"></a><figcaption>步骤 1–2：选择文件后点击「导入」 · 点击图片查看大图</figcaption></figure>
@@ -146,7 +179,7 @@
 </div>
 </section>
 <section id="section-3">
-<h2>文本词表怎么写
+<h2 class="wa-reveal">文本词表怎么写
 </h2>
 <p>支持「词语 编码」或「编码 词语」，可带权重。下面使用 Tab 分隔，示例词语与编码均按 86 五笔填写。
 </p>
@@ -158,7 +191,7 @@
 </p>
 </section>
 <section id="section-4">
-<h2>在 iPhone 或 iPad 上管理
+<h2 class="wa-reveal">在 iPhone 或 iPad 上管理
 </h2>
 <p>打开 WA 五笔主 App，在设置中进入「管理词库」，可在线下载搜狗、Rime、清华词库，也可导入本地文件。允许完全访问后，键盘扩展的词库编辑和学习可以写入主 App 的共享词库。
 </p>

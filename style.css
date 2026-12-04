@@ -3,29 +3,19 @@
  * axes: light/grotesk-sans/chromatic-green · posture: restrained · job: try and download WA Wubi · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · lighter hierarchy and distinct composition and keyboard surfaces. */
 /* Hallmark · dismissed 77 · the workbench is a separate named region in the hero, with the features and install below. */
-@import url("./tokens.css?v=3");
-@import url("./base.css?v=2");
+@import url("./tokens.css?v=5");
+@import url("./base.css?v=3");
 
 .shell {
   width: calc(100% - var(--gutter) - var(--gutter));
   max-width: var(--container);
   margin-inline: auto;
 }
-.masthead, .footer {
+.footer {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-lg);
-}
-.masthead {
-  width: fit-content;
-  max-width: calc(100% - var(--gutter) - var(--gutter));
-  min-height: 60px;
-  margin-block-start: var(--space-lg);
-  padding: var(--space-2xs) var(--space-lg);
-  border: 1px solid var(--color-rule);
-  border-radius: var(--radius-pill);
-  background: var(--color-nav);
 }
 .wordmark {
   display: inline-flex;
@@ -36,21 +26,6 @@
   font-weight: 700;
 }
 .wordmark img { display: block; flex: none; }
-nav { display: flex; align-items: center; gap: var(--space-lg); }
-nav a, .footer > a:last-child {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: var(--color-muted);
-  font-size: var(--text-sm);
-  white-space: nowrap;
-}
-nav a:hover, .footer > a:last-child:hover {
-  color: var(--color-ink);
-  text-decoration: underline;
-  text-underline-offset: .25em;
-}
-
 .hero {
   position: relative;
   isolation: isolate;
@@ -165,8 +140,6 @@ nav a:hover, .footer > a:last-child:hover {
 }
 .intro h1 {
   font-weight: 500;
-  line-height: 1.08;
-  letter-spacing: -.04em;
 }
 .hero-actions {
   display: grid;
@@ -176,21 +149,8 @@ nav a:hover, .footer > a:last-child:hover {
 }
 .lead { max-width: 32ch; color: var(--color-muted); font-size: var(--text-lead); }
 .compatibility { color: var(--color-muted); font-size: var(--text-sm); }
-.primary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex: none;
-  min-height: 48px;
-  padding: var(--space-sm) var(--space-lg);
-  border-radius: var(--radius-control);
-  background: var(--color-action);
-  color: var(--color-action-ink);
-  font-weight: 700;
-  transition: transform var(--dur-micro) var(--ease-out);
-}
-.primary:hover { background: var(--color-action-hover); color: var(--color-action-ink); }
-.primary:active { transform: translateY(2px); }
+/* button geometry comes from the shared family button */
+.primary { flex: none; }
 
 .stage {
   min-width: 0;
@@ -397,14 +357,12 @@ nav a:hover, .footer > a:last-child:hover {
 .feature-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: var(--space-xl);
+  gap: var(--space-lg);
 }
 .feature-list article {
   display: grid;
   align-content: start;
   gap: var(--space-sm);
-  padding-block: var(--space-lg) var(--space-xl);
-  border-top: 1px solid var(--color-rule);
 }
 .feature-list p, .install p, .install ol { color: var(--color-muted); }
 .install { padding-block: var(--space-3xl); background: var(--color-paper); color: var(--color-ink); }
@@ -416,19 +374,6 @@ nav a:hover, .footer > a:last-child:hover {
 }
 .install p { margin-block: var(--space-md) var(--space-lg); }
 .download-options { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); }
-.download-ios {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-xs);
-  min-height: 48px;
-  padding-inline: var(--space-md);
-  border: 1px solid var(--color-rule);
-  border-radius: var(--radius-control);
-  background: var(--color-paper-2);
-  color: var(--color-muted);
-  font-weight: 700;
-}
-.download-ios:hover { background: var(--color-paper-3); color: var(--color-ink); }
 .install ol { display: grid; gap: var(--space-lg); margin: 0; padding-inline-start: var(--space-lg); }
 .install li { padding-inline-start: var(--space-xs); }
 .install li::marker { color: var(--color-focus); font-weight: 700; }
@@ -441,8 +386,6 @@ nav a:hover, .footer > a:last-child:hover {
 }
 @media (max-width: 48rem) {
   .mobile-preview-gallery { grid-template-columns: minmax(0, 1fr); }
-  .masthead { min-height: 56px; padding-inline: var(--space-sm); margin-block-start: var(--space-md); }
-  nav { gap: var(--space-sm); }
   .hero { gap: var(--space-xl); padding-block: var(--space-xl) var(--space-2xl); }
   .intro { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); }
   .hero-actions { gap: var(--space-sm); }
@@ -456,21 +399,18 @@ nav a:hover, .footer > a:last-child:hover {
   .feature-layout { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); }
   .feature-layout h2 { max-width: none; }
   .feature-list, .install-layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .feature-list { gap: var(--space-lg); }
   .install-layout { gap: var(--space-xl); }
-  .feature-list article { padding-block: var(--space-lg); }
 }
 @media (max-width: 23rem) {
-  :root { --gutter: var(--space-md); }
-  .masthead { gap: var(--space-sm); }
   .wordmark img { width: 28px; height: 28px; }
-  nav { gap: var(--space-xs); }
-  nav a { font-size: var(--text-xs); }
   .stage { padding-inline: var(--space-sm); }
   .quiet { padding-inline: var(--space-xs); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .motion-ready .stage, [data-playing] .choice[data-active], .typed[data-commit] { animation: none; }
-  .primary, .key { transition: none; }
+  .key { transition: none; }
+  .key:active, .key[data-hit] { transform: none; }
   .motion-wash, .motion-track::after { animation: none; }
 }

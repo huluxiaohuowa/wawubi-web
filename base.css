@@ -2,7 +2,7 @@
 html, body { overflow-x: clip; }
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: var(--space-lg);
+  scroll-padding-top: calc(var(--wa-header-height) + var(--space-lg));
   scrollbar-color: var(--color-muted) var(--color-paper);
 }
 body {
@@ -20,14 +20,24 @@ h1, h2, h3 {
   margin: 0;
   font-family: var(--font-display);
   font-weight: 700;
-  line-height: 1.12;
-  letter-spacing: var(--tracking-display);
   overflow-wrap: break-word;
   text-wrap: balance;
 }
-h1 { font-size: var(--text-display); }
-h2 { font-size: var(--text-section); }
-h3 { font-size: var(--text-title); }
+h1 {
+  font-size: var(--text-display);
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
+}
+h2 {
+  font-size: var(--text-section);
+  line-height: var(--leading-section);
+  letter-spacing: var(--tracking-section);
+}
+h3 {
+  font-size: var(--text-title);
+  line-height: var(--leading-section);
+  letter-spacing: var(--tracking-section);
+}
 p { max-width: 65ch; margin: 0; text-wrap: pretty; }
 button, input, textarea { font: inherit; }
 button { cursor: pointer; }

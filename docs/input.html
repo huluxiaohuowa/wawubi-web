@@ -9,19 +9,52 @@
 <link rel="icon" href="/favicon.ico?v=20261119" sizes="any">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon-wa-wubi.png?v=20261119">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261119">
-<link rel="stylesheet" href="/style.css?v=site-9">
+<link rel="stylesheet" href="../wa-family.css?v=2">
+<script src="../wa-family.js?v=2"></script>
+<link rel="stylesheet" href="/style.css?v=site-10">
 <link rel="stylesheet" href="/stories.css?v=2">
-<link rel="stylesheet" href="/site.css?v=2">
+<link rel="stylesheet" href="/site.css?v=3">
 <title>中英文与辅助输入 · WA 五笔</title>
 <script src="/docs.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">跳到正文</a>
-<header class="shell masthead"><a href="/" class="wordmark"><img src="/logo.png" width="36" height="36" alt=""> WA 五笔</a>
-<nav aria-label="主导航"><a href="/">首页</a>
-<a href="/docs/" aria-current="page">文档</a><a href="/themes.html">主题</a><a href="/download.html">下载</a><a href="/about.html">关于</a>
-</nav>
+<header class="wa-header">
+  <div class="wa-header__inner">
+    <a class="wa-brand" href="/"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></a>
+    <nav class="wa-nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+    <div class="wa-header-tools">
+      <button class="wa-menu-toggle" type="button" data-wa-menu-toggle aria-expanded="false" aria-controls="wa-drawer" aria-label="打开导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
 </header>
+
+<div class="wa-drawer" id="wa-drawer" data-wa-drawer role="dialog" aria-modal="true" aria-label="站点导航">
+  <div class="wa-drawer__backdrop"></div>
+  <div class="wa-drawer__panel">
+    <div class="wa-drawer__head">
+      <span class="wa-brand"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></span>
+      <button class="wa-drawer__close" type="button" data-wa-drawer-close aria-label="关闭导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav class="wa-drawer__nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+  </div>
+</div>
 <main class="shell docs-layout" id="main-content">
 <aside class="docs-sidebar">
 <details class="docs-nav" open>
@@ -73,7 +106,7 @@
 </aside>
 <article class="doc-article">
 <header>
-<h1>中英文与辅助输入
+<h1 class="wa-reveal">中英文与辅助输入
 </h1>
 <p class="doc-lead">临时拼音、输入方案、日期金额、繁体和标点设置。
 </p>
@@ -87,13 +120,13 @@
 </nav>
 </details>
 <section id="section-1">
-<h2>五笔、拼音与混合方案
+<h2 class="wa-reveal">五笔、拼音与混合方案
 </h2>
 <p>在输入法菜单或「设置 → 输入 → 编码方案」选择五笔、拼音或五笔拼音混合。只临时查一个不会拆的字时，可以按反引号进入临时拼音，候选旁会显示五笔编码。
 </p>
 </section>
 <section id="section-2">
-<h2>临时英文与转换
+<h2 class="wa-reveal">临时英文与转换
 </h2>
 <p>在空闲时按分号，或输入大写字母，可以进入临时英文。分号模式里输入 <code>2026-11-19</code> 或 <code>123.45</code> 后确认，可得到中文日期或大写金额。
 </p>
@@ -101,14 +134,14 @@
 </p>
 </section>
 <section id="section-3">
-<h2>繁体与标点
+<h2 class="wa-reveal">繁体与标点
 </h2>
 <p>Control + Option + T 切换简体与繁体输出。Control + . 切换中英文标点。在「设置 → 标点」可以选择中文、英文或自定义方案，并设置直角引号、成对引号和单个符号的输出映射。
 </p>
 </section>
 <p>需要进一步补全、问字或翻译选中的文字时，可按需配置 <a href="/docs/cloud.html">云联想</a>。云端能力默认关闭。</p>
 <section id="section-4">
-<h2>不同应用默认使用不同语言
+<h2 class="wa-reveal">不同应用默认使用不同语言
 </h2>
 <ol>
 <li>打开「设置 → 应用规则」。

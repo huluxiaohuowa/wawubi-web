@@ -9,19 +9,52 @@
 <link rel="icon" href="/favicon.ico?v=20261119" sizes="any">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon-wa-wubi.png?v=20261119">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261119">
-<link rel="stylesheet" href="/style.css?v=site-9">
+<link rel="stylesheet" href="../wa-family.css?v=2">
+<script src="../wa-family.js?v=2"></script>
+<link rel="stylesheet" href="/style.css?v=site-10">
 <link rel="stylesheet" href="/stories.css?v=2">
-<link rel="stylesheet" href="/site.css?v=2">
+<link rel="stylesheet" href="/site.css?v=3">
 <title>用户词库与自动加词 · WA 五笔</title>
 <script src="/docs.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">跳到正文</a>
-<header class="shell masthead"><a href="/" class="wordmark"><img src="/logo.png" width="36" height="36" alt=""> WA 五笔</a>
-<nav aria-label="主导航"><a href="/">首页</a>
-<a href="/docs/" aria-current="page">文档</a><a href="/themes.html">主题</a><a href="/download.html">下载</a><a href="/about.html">关于</a>
-</nav>
+<header class="wa-header">
+  <div class="wa-header__inner">
+    <a class="wa-brand" href="/"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></a>
+    <nav class="wa-nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+    <div class="wa-header-tools">
+      <button class="wa-menu-toggle" type="button" data-wa-menu-toggle aria-expanded="false" aria-controls="wa-drawer" aria-label="打开导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
 </header>
+
+<div class="wa-drawer" id="wa-drawer" data-wa-drawer role="dialog" aria-modal="true" aria-label="站点导航">
+  <div class="wa-drawer__backdrop"></div>
+  <div class="wa-drawer__panel">
+    <div class="wa-drawer__head">
+      <span class="wa-brand"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></span>
+      <button class="wa-drawer__close" type="button" data-wa-drawer-close aria-label="关闭导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav class="wa-drawer__nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+  </div>
+</div>
 <main class="shell docs-layout" id="main-content">
 <aside class="docs-sidebar">
 <details class="docs-nav" open>
@@ -73,7 +106,7 @@
 </aside>
 <article class="doc-article">
 <header>
-<h1>用户词库与自动加词
+<h1 class="wa-reveal">用户词库与自动加词
 </h1>
 <p class="doc-lead">手动加词，或在拆字输入后把新词记进用户词库。
 </p>
@@ -87,7 +120,7 @@
 </nav>
 </details>
 <section id="section-1">
-<h2>手动添加词条
+<h2 class="wa-reveal">手动添加词条
 </h2>
 <p>打开输入法菜单中的用户词库，或使用 Control + Option + Command + ]。输入词条后会自动填写编码，需要时可在右栏手动修改，再点击保存。
 </p>
@@ -96,7 +129,7 @@
 </section>
 <figure class="doc-operation"><a href="/images/docs/personal-editor.webp" aria-label="查看大图：编辑用户词库，示例五笔已自动填写编码 ggtt"><img src="/images/docs/personal-editor.webp" alt="编辑用户词库，示例五笔已自动填写编码 ggtt" width="1060" height="836" loading="lazy" decoding="async"></a><figcaption>步骤 1：输入「五笔」，检查自动生成的 ggtt；需要时修改编码，再点击「保存」 · 点击图片查看大图</figcaption></figure>
 <section id="section-2">
-<h2>从拆字输入自动加词
+<h2 class="wa-reveal">从拆字输入自动加词
 </h2>
 <p>两种自动加词方式都在「设置 → 词库 → 自动加词」，可分别开启。</p>
 <ol>
@@ -112,7 +145,7 @@
 <figure class="doc-operation"><a href="/images/docs/auto-phrases.webp" aria-label="查看大图：词库自动加词设置，连续上屏自动组词已开启，最大词长四字"><img src="/images/docs/auto-phrases.webp" alt="词库自动加词设置，连续上屏自动组词已开启，最大词长四字" width="1468" height="1142" loading="lazy" decoding="async"></a><figcaption>步骤 2：在「词库 → 自动加词」选择需要的方式。连续组词与删码重打可分别开启 · 点击图片查看大图</figcaption></figure>
 <p>如果开关不可用，检查下方「86 五笔词库方案」是否选择了「仅单字」。需要词组时切回「字与词组」。</p>
 <section id="section-3">
-<h2>用微信练习
+<h2 class="wa-reveal">用微信练习
 </h2>
 <p>例如输入 <code>tmwy</code> 后没有找到需要的「微信」，删掉编码，再分别选「微」和「信」。编码吻合后，下一次可用 <code>tmwy</code> 输入整词。
 </p>
@@ -120,7 +153,7 @@
 </p>
 </section>
 <section id="section-4">
-<h2>带到另一台设备
+<h2 class="wa-reveal">带到另一台设备
 </h2>
 <p>用户词库可以参与 <a href="sync.html">iCloud 同步</a>。在 iOS 系统键盘中保存学习结果，还需要允许完全访问。
 </p>

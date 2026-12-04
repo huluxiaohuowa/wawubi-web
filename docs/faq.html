@@ -9,19 +9,52 @@
 <link rel="icon" href="/favicon.ico?v=20261119" sizes="any">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon-wa-wubi.png?v=20261119">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261119">
-<link rel="stylesheet" href="/style.css?v=site-9">
+<link rel="stylesheet" href="../wa-family.css?v=2">
+<script src="../wa-family.js?v=2"></script>
+<link rel="stylesheet" href="/style.css?v=site-10">
 <link rel="stylesheet" href="/stories.css?v=2">
-<link rel="stylesheet" href="/site.css?v=2">
+<link rel="stylesheet" href="/site.css?v=3">
 <title>常见问题 · WA 五笔</title>
 <script src="/docs.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">跳到正文</a>
-<header class="shell masthead"><a href="/" class="wordmark"><img src="/logo.png" width="36" height="36" alt=""> WA 五笔</a>
-<nav aria-label="主导航"><a href="/">首页</a>
-<a href="/docs/" aria-current="page">文档</a><a href="/themes.html">主题</a><a href="/download.html">下载</a><a href="/about.html">关于</a>
-</nav>
+<header class="wa-header">
+  <div class="wa-header__inner">
+    <a class="wa-brand" href="/"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></a>
+    <nav class="wa-nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+    <div class="wa-header-tools">
+      <button class="wa-menu-toggle" type="button" data-wa-menu-toggle aria-expanded="false" aria-controls="wa-drawer" aria-label="打开导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
 </header>
+
+<div class="wa-drawer" id="wa-drawer" data-wa-drawer role="dialog" aria-modal="true" aria-label="站点导航">
+  <div class="wa-drawer__backdrop"></div>
+  <div class="wa-drawer__panel">
+    <div class="wa-drawer__head">
+      <span class="wa-brand"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></span>
+      <button class="wa-drawer__close" type="button" data-wa-drawer-close aria-label="关闭导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav class="wa-drawer__nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+  </div>
+</div>
 <main class="shell docs-layout" id="main-content">
 <aside class="docs-sidebar">
 <details class="docs-nav" open>
@@ -73,7 +106,7 @@
 </aside>
 <article class="doc-article">
 <header>
-<h1>常见问题
+<h1 class="wa-reveal">常见问题
 </h1>
 <p class="doc-lead">找不到输入源、候选行为与同步权限的排查入口。
 </p>
@@ -87,37 +120,37 @@
 </nav>
 </details>
 <section id="section-1">
-<h2>安装后找不到 Mac 输入源
+<h2 class="wa-reveal">安装后找不到 Mac 输入源
 </h2>
 <p>先到系统设置的文本输入列表中添加 WA 五笔。首次安装后如果简体中文分类中没有出现，保存工作，注销并重新登录，再添加。完整步骤见 <a href="install-mac.html">安装 Mac 版</a>。
 </p>
 </section>
 <section id="section-2">
-<h2>Enter 怎么没有选首词
+<h2 class="wa-reveal">Enter 怎么没有选首词
 </h2>
 <p>默认 Enter 提交英文编码，空格选择首选。在「设置 → 输入 → Enter 键」中可以选择上屏候选。分号、单引号和第五键上屏也有各自的开关。
 </p>
 </section>
 <section id="section-3">
-<h2>自动加词没有记住
+<h2 class="wa-reveal">自动加词没有记住
 </h2>
 <p>先确认已开启「从拆字输入自动加词」。该功能需要删掉未选中的四码，再逐字上屏，组合编码与原编码吻合。iOS 键盘保存学习结果还需要完全访问。也可打开用户词库手动添加。
 </p>
 </section>
 <section id="section-4">
-<h2>语音没有开始录音
+<h2 class="wa-reveal">语音没有开始录音
 </h2>
 <p>先检查语音已开启、快捷键正确，并且麦克风和语音识别权限可用。选云服务时还要确认服务地址、模型和密钥。首次设置可先使用 Apple Speech 测试。
 </p>
 </section>
 <section id="section-5">
-<h2>词库或设置没有同步
+<h2 class="wa-reveal">词库或设置没有同步
 </h2>
 <p>检查两台设备的 Apple 账户与 iCloud Drive，再分别点击立即同步查看状态。密钥和系统权限不会随词库同步，需要在每台设备配置。
 </p>
 </section>
 <section id="section-6">
-<h2>怎样反馈问题
+<h2 class="wa-reveal">怎样反馈问题
 </h2>
 <p>通过 <a href="https://github.com/huluxiaohuowa/wa-wubi/issues">GitHub Issues</a> 描述系统版本、WA 五笔版本、输入方案、相关开关、复现步骤与预期结果。可以用无敏感内容的词句演示问题。不要在公开问题中发送密钥、私人词库或录音。
 </p>

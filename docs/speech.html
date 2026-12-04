@@ -9,19 +9,52 @@
 <link rel="icon" href="/favicon.ico?v=20261119" sizes="any">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon-wa-wubi.png?v=20261119">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261119">
-<link rel="stylesheet" href="/style.css?v=site-9">
+<link rel="stylesheet" href="../wa-family.css?v=2">
+<script src="../wa-family.js?v=2"></script>
+<link rel="stylesheet" href="/style.css?v=site-10">
 <link rel="stylesheet" href="/stories.css?v=2">
-<link rel="stylesheet" href="/site.css?v=2">
+<link rel="stylesheet" href="/site.css?v=3">
 <title>语音输入 · WA 五笔</title>
 <script src="/docs.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">跳到正文</a>
-<header class="shell masthead"><a href="/" class="wordmark"><img src="/logo.png" width="36" height="36" alt=""> WA 五笔</a>
-<nav aria-label="主导航"><a href="/">首页</a>
-<a href="/docs/" aria-current="page">文档</a><a href="/themes.html">主题</a><a href="/download.html">下载</a><a href="/about.html">关于</a>
-</nav>
+<header class="wa-header">
+  <div class="wa-header__inner">
+    <a class="wa-brand" href="/"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></a>
+    <nav class="wa-nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+    <div class="wa-header-tools">
+      <button class="wa-menu-toggle" type="button" data-wa-menu-toggle aria-expanded="false" aria-controls="wa-drawer" aria-label="打开导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
 </header>
+
+<div class="wa-drawer" id="wa-drawer" data-wa-drawer role="dialog" aria-modal="true" aria-label="站点导航">
+  <div class="wa-drawer__backdrop"></div>
+  <div class="wa-drawer__panel">
+    <div class="wa-drawer__head">
+      <span class="wa-brand"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></span>
+      <button class="wa-drawer__close" type="button" data-wa-drawer-close aria-label="关闭导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav class="wa-drawer__nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+  </div>
+</div>
 <main class="shell docs-layout" id="main-content">
 <aside class="docs-sidebar">
 <details class="docs-nav" open>
@@ -73,7 +106,7 @@
 </aside>
 <article class="doc-article">
 <header>
-<h1>语音输入
+<h1 class="wa-reveal">语音输入
 </h1>
 <p class="doc-lead">设置识别服务、录音快捷键及必要权限。
 </p>
@@ -87,7 +120,7 @@
 </nav>
 </details>
 <section id="section-1">
-<h2>Mac 上开启语音
+<h2 class="wa-reveal">Mac 上开启语音
 </h2>
 <ol>
 <li>打开「设置 → 语音」。语音默认关闭，按需启用。
@@ -101,7 +134,7 @@
 </p>
 </section>
 <section id="section-2">
-<h2>选择识别服务
+<h2 class="wa-reveal">选择识别服务
 </h2>
 <p>Apple Speech 在系统支持时优先设备端识别，也可强制仅设备端。云服务可选 OpenAI、Groq、硅基流动或自定义 HTTPS 转写地址。
 </p>
@@ -109,13 +142,13 @@
 </p>
 </section>
 <section id="section-3">
-<h2>音频与密钥
+<h2 class="wa-reveal">音频与密钥
 </h2>
 <p>主动选择云服务后，松手时音频会发送给所选服务商。API 密钥保存在本机钥匙串，临时录音文件使用后移除。服务商自身的数据留存规则请查看对应政策。
 </p>
 </section>
 <section id="section-4">
-<h2>iPhone 和 iPad
+<h2 class="wa-reveal">iPhone 和 iPad
 </h2>
 <p>语音设置与录音在 WA 五笔主 App 中使用。系统键盘扩展不访问麦克风。iOS 自带听写由系统提供，适用 Apple 的听写隐私政策。详见 <a href="/privacy.html">iOS 隐私政策</a>。
 </p>

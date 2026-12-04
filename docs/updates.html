@@ -9,19 +9,52 @@
 <link rel="icon" href="/favicon.ico?v=20261119" sizes="any">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon-wa-wubi.png?v=20261119">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261119">
-<link rel="stylesheet" href="/style.css?v=site-9">
+<link rel="stylesheet" href="../wa-family.css?v=2">
+<script src="../wa-family.js?v=2"></script>
+<link rel="stylesheet" href="/style.css?v=site-10">
 <link rel="stylesheet" href="/stories.css?v=2">
-<link rel="stylesheet" href="/site.css?v=2">
+<link rel="stylesheet" href="/site.css?v=3">
 <title>更新与版本 · WA 五笔</title>
 <script src="/docs.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">跳到正文</a>
-<header class="shell masthead"><a href="/" class="wordmark"><img src="/logo.png" width="36" height="36" alt=""> WA 五笔</a>
-<nav aria-label="主导航"><a href="/">首页</a>
-<a href="/docs/" aria-current="page">文档</a><a href="/themes.html">主题</a><a href="/download.html">下载</a><a href="/about.html">关于</a>
-</nav>
+<header class="wa-header">
+  <div class="wa-header__inner">
+    <a class="wa-brand" href="/"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></a>
+    <nav class="wa-nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+    <div class="wa-header-tools">
+      <button class="wa-menu-toggle" type="button" data-wa-menu-toggle aria-expanded="false" aria-controls="wa-drawer" aria-label="打开导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
 </header>
+
+<div class="wa-drawer" id="wa-drawer" data-wa-drawer role="dialog" aria-modal="true" aria-label="站点导航">
+  <div class="wa-drawer__backdrop"></div>
+  <div class="wa-drawer__panel">
+    <div class="wa-drawer__head">
+      <span class="wa-brand"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></span>
+      <button class="wa-drawer__close" type="button" data-wa-drawer-close aria-label="关闭导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav class="wa-drawer__nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+  </div>
+</div>
 <main class="shell docs-layout" id="main-content">
 <aside class="docs-sidebar">
 <details class="docs-nav" open>
@@ -73,7 +106,7 @@
 </aside>
 <article class="doc-article">
 <header>
-<h1>更新与版本
+<h1 class="wa-reveal">更新与版本
 </h1>
 <p class="doc-lead">获取新版、检查更新与安装后的验证。
 </p>
@@ -87,7 +120,7 @@
 </nav>
 </details>
 <section id="section-1">
-<h2>更新 Mac 版
+<h2 class="wa-reveal">更新 Mac 版
 </h2>
 <p>从输入法菜单手动检查更新，或在设置中开启自动下载并安装。下载通过校验后安装，系统可能请求管理员授权。
 </p>
@@ -95,13 +128,13 @@
 </p>
 </section>
 <section id="section-2">
-<h2>下载慢或获取失败
+<h2 class="wa-reveal">下载慢或获取失败
 </h2>
 <p>Mac 更新器优先通过 GitHub 获取，失败后会尝试加速源。网络仍不通时，可以稍后重试，或直接查看 <a href="https://github.com/huluxiaohuowa/wa-wubi/releases">GitHub Releases</a>。
 </p>
 </section>
 <section id="section-3">
-<h2>更新后检查什么
+<h2 class="wa-reveal">更新后检查什么
 </h2>
 <ul>
 <li>确认输入法菜单中的版本与刚安装的版本一致。
@@ -113,7 +146,7 @@
 </ul>
 </section>
 <section id="section-4">
-<h2>更新 iOS 版
+<h2 class="wa-reveal">更新 iOS 版
 </h2>
 <p>iOS 版通过 <a href="https://apps.apple.com/app/wa-%E4%BA%94%E7%AC%94/id6836243127">App Store</a> 更新。商店页面提供当前版本与设备要求。
 </p>

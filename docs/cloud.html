@@ -9,19 +9,52 @@
 <link rel="icon" href="/favicon.ico?v=20261119" sizes="any">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon-wa-wubi.png?v=20261119">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261119">
-<link rel="stylesheet" href="/style.css?v=site-9">
+<link rel="stylesheet" href="../wa-family.css?v=2">
+<script src="../wa-family.js?v=2"></script>
+<link rel="stylesheet" href="/style.css?v=site-10">
 <link rel="stylesheet" href="/stories.css?v=2">
-<link rel="stylesheet" href="/site.css?v=2">
+<link rel="stylesheet" href="/site.css?v=3">
 <title>云联想、问字与翻译 · WA 五笔</title>
 <script src="/docs.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">跳到正文</a>
-<header class="shell masthead"><a href="/" class="wordmark"><img src="/logo.png" width="36" height="36" alt=""> WA 五笔</a>
-<nav aria-label="主导航"><a href="/">首页</a>
-<a href="/docs/" aria-current="page">文档</a><a href="/themes.html">主题</a><a href="/download.html">下载</a><a href="/about.html">关于</a>
-</nav>
+<header class="wa-header">
+  <div class="wa-header__inner">
+    <a class="wa-brand" href="/"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></a>
+    <nav class="wa-nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+    <div class="wa-header-tools">
+      <button class="wa-menu-toggle" type="button" data-wa-menu-toggle aria-expanded="false" aria-controls="wa-drawer" aria-label="打开导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
 </header>
+
+<div class="wa-drawer" id="wa-drawer" data-wa-drawer role="dialog" aria-modal="true" aria-label="站点导航">
+  <div class="wa-drawer__backdrop"></div>
+  <div class="wa-drawer__panel">
+    <div class="wa-drawer__head">
+      <span class="wa-brand"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></span>
+      <button class="wa-drawer__close" type="button" data-wa-drawer-close aria-label="关闭导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav class="wa-drawer__nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/docs/" aria-current="page">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+  </div>
+</div>
 <main class="shell docs-layout" id="main-content">
 <aside class="docs-sidebar">
 <details class="docs-nav" open>
@@ -71,7 +104,7 @@
 </nav>
 </details>
 </aside>
-<article class="doc-article"><header><h1>云联想、问字与翻译</h1><p class="doc-lead">连接自己选择的兼容服务，按需补全、问字和翻译。</p><p class="doc-scope">适用 Mac</p></header><details class="doc-toc-inline"><summary>本页内容</summary><nav aria-label="本页目录"><a href="#setup">填写服务配置</a><a href="#predict">按需开启云联想</a><a href="#ask">问字与翻译选中文字</a><a href="#glosses">为语言学习补充译词</a><a href="#troubleshoot">没有返回结果时</a></nav></details><section id="setup"><h2>填写服务配置</h2><p>云联想默认关闭。在输入法菜单打开「设置 → 云联想」，填写服务商提供的 OpenAI 兼容 API 基础地址、模型 ID 和 API Key。需要翻译时填写目标语言，最后点击「保存设置」。</p><figure class="doc-operation"><a href="/images/docs/cloud-settings.webp" aria-label="查看大图：云联想设置，包含服务地址、模型、密钥及翻译目标语言"><img src="/images/docs/cloud-settings.webp" alt="云联想设置，包含服务地址、模型、密钥及翻译目标语言" width="1468" height="1142" loading="lazy" decoding="async"></a><figcaption>步骤 1：填写服务商配置。截图中的地址、模型和密钥留空，需使用你自己的配置 · 点击图片查看大图</figcaption></figure><p>API Key 保存在本机钥匙串。服务商的额度与计费由服务商管理，WA 五笔不提供模型账户。</p></section><section id="predict"><h2>按需开启云联想</h2><ol><li>勾选「启用云联想」并保存设置。</li><li>在文本框中输入五笔或拼音，稍作停顿。</li><li>有返回结果时，云端建议会进入候选列表，按通常的选字方式上屏。</li></ol><p>启用后，停顿时可能发送当前五笔或拼音候选，以及本输入框内刚由 WA 五笔上屏的文字。使用前请确认愿意将这些内容发送给所选服务商。</p></section><section id="ask"><h2>问字与翻译选中文字</h2><ol><li>需要问字时，从输入法菜单选择「问字…」，填写问题后提交。</li><li>需要翻译时，先在当前应用中选中文字，再从输入法菜单选择「翻译选中文字…」。</li><li>查看返回结果。翻译目标语言使用云联想设置中的选项。</li></ol><p>问字和翻译只发送你手动提交的文字。未选中文字时，先选择一段文本再试。</p></section><section id="glosses"><h2>为语言学习补充译词</h2><p>先在「设置 → 外观」开启语言学习，再在本页勾选「为语言学习提供云端译词」。缺少本地释义的候选会交给服务商翻译。完整说明与候选窗示例见 <a href="/docs/language-learning.html">语言学习</a>。</p></section><section id="troubleshoot"><h2>没有返回结果时</h2><ul><li>确认已经保存配置，服务地址与模型名称符合服务商要求。</li><li>检查 API Key、可用额度和网络连接。</li><li>先用简短且不含私人信息的文字测试。</li><li>如果不需要云端候选，可关闭「启用云联想」。日常本地五笔查码仍可使用。</li></ul><p>网络使用范围见 <a href="/docs/data.html">隐私与数据边界</a>。</p></section><nav class="doc-pagination" aria-label="前后文档"><a href="/docs/input.html"><span>上一篇</span>中英文与辅助输入</a><a href="/docs/appearance.html"><span>下一篇</span>外观与候选顺序</a></nav></article>
+<article class="doc-article"><header><h1 class="wa-reveal">云联想、问字与翻译</h1><p class="doc-lead">连接自己选择的兼容服务，按需补全、问字和翻译。</p><p class="doc-scope">适用 Mac</p></header><details class="doc-toc-inline"><summary>本页内容</summary><nav aria-label="本页目录"><a href="#setup">填写服务配置</a><a href="#predict">按需开启云联想</a><a href="#ask">问字与翻译选中文字</a><a href="#glosses">为语言学习补充译词</a><a href="#troubleshoot">没有返回结果时</a></nav></details><section id="setup"><h2 class="wa-reveal">填写服务配置</h2><p>云联想默认关闭。在输入法菜单打开「设置 → 云联想」，填写服务商提供的 OpenAI 兼容 API 基础地址、模型 ID 和 API Key。需要翻译时填写目标语言，最后点击「保存设置」。</p><figure class="doc-operation"><a href="/images/docs/cloud-settings.webp" aria-label="查看大图：云联想设置，包含服务地址、模型、密钥及翻译目标语言"><img src="/images/docs/cloud-settings.webp" alt="云联想设置，包含服务地址、模型、密钥及翻译目标语言" width="1468" height="1142" loading="lazy" decoding="async"></a><figcaption>步骤 1：填写服务商配置。截图中的地址、模型和密钥留空，需使用你自己的配置 · 点击图片查看大图</figcaption></figure><p>API Key 保存在本机钥匙串。服务商的额度与计费由服务商管理，WA 五笔不提供模型账户。</p></section><section id="predict"><h2 class="wa-reveal">按需开启云联想</h2><ol><li>勾选「启用云联想」并保存设置。</li><li>在文本框中输入五笔或拼音，稍作停顿。</li><li>有返回结果时，云端建议会进入候选列表，按通常的选字方式上屏。</li></ol><p>启用后，停顿时可能发送当前五笔或拼音候选，以及本输入框内刚由 WA 五笔上屏的文字。使用前请确认愿意将这些内容发送给所选服务商。</p></section><section id="ask"><h2 class="wa-reveal">问字与翻译选中文字</h2><ol><li>需要问字时，从输入法菜单选择「问字…」，填写问题后提交。</li><li>需要翻译时，先在当前应用中选中文字，再从输入法菜单选择「翻译选中文字…」。</li><li>查看返回结果。翻译目标语言使用云联想设置中的选项。</li></ol><p>问字和翻译只发送你手动提交的文字。未选中文字时，先选择一段文本再试。</p></section><section id="glosses"><h2 class="wa-reveal">为语言学习补充译词</h2><p>先在「设置 → 外观」开启语言学习，再在本页勾选「为语言学习提供云端译词」。缺少本地释义的候选会交给服务商翻译。完整说明与候选窗示例见 <a href="/docs/language-learning.html">语言学习</a>。</p></section><section id="troubleshoot"><h2 class="wa-reveal">没有返回结果时</h2><ul><li>确认已经保存配置，服务地址与模型名称符合服务商要求。</li><li>检查 API Key、可用额度和网络连接。</li><li>先用简短且不含私人信息的文字测试。</li><li>如果不需要云端候选，可关闭「启用云联想」。日常本地五笔查码仍可使用。</li></ul><p>网络使用范围见 <a href="/docs/data.html">隐私与数据边界</a>。</p></section><nav class="doc-pagination" aria-label="前后文档"><a href="/docs/input.html"><span>上一篇</span>中英文与辅助输入</a><a href="/docs/appearance.html"><span>下一篇</span>外观与候选顺序</a></nav></article>
 <aside class="doc-toc"><nav aria-label="本页目录"><h2>本页内容</h2><a href="#setup">填写服务配置</a><a href="#predict">按需开启云联想</a><a href="#ask">问字与翻译选中文字</a><a href="#glosses">为语言学习补充译词</a><a href="#troubleshoot">没有返回结果时</a></nav></aside>
 </main>
 <footer class="shell footer"><a href="/" class="wordmark"><img src="/logo.png" width="36" height="36" alt=""> WA 五笔</a>

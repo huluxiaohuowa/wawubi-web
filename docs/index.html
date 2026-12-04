@@ -9,19 +9,52 @@
 <link rel="icon" href="/favicon.ico?v=20261119" sizes="any">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon-wa-wubi.png?v=20261119">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261119">
-<link rel="stylesheet" href="/style.css?v=site-9">
+<link rel="stylesheet" href="../wa-family.css?v=2">
+<script src="../wa-family.js?v=2"></script>
+<link rel="stylesheet" href="/style.css?v=site-10">
 <link rel="stylesheet" href="/stories.css?v=2">
-<link rel="stylesheet" href="/site.css?v=2">
+<link rel="stylesheet" href="/site.css?v=3">
 <title>从第一次输入开始 · WA 五笔</title>
 <script src="/docs.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">跳到正文</a>
-<header class="shell masthead"><a href="/" class="wordmark"><img src="/logo.png" width="36" height="36" alt=""> WA 五笔</a>
-<nav aria-label="主导航"><a href="/">首页</a>
-<a href="/docs/" aria-current="page">文档</a><a href="/themes.html">主题</a><a href="/download.html">下载</a><a href="/about.html">关于</a>
-</nav>
+<header class="wa-header">
+  <div class="wa-header__inner">
+    <a class="wa-brand" href="/"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></a>
+    <nav class="wa-nav" aria-label="主导航">
+      <a href="/" aria-current="page">首页</a>
+      <a href="/docs/">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+    <div class="wa-header-tools">
+      <button class="wa-menu-toggle" type="button" data-wa-menu-toggle aria-expanded="false" aria-controls="wa-drawer" aria-label="打开导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
 </header>
+
+<div class="wa-drawer" id="wa-drawer" data-wa-drawer role="dialog" aria-modal="true" aria-label="站点导航">
+  <div class="wa-drawer__backdrop"></div>
+  <div class="wa-drawer__panel">
+    <div class="wa-drawer__head">
+      <span class="wa-brand"><img src="/logo.png" alt="" width="36" height="36"><span>WA 五笔</span></span>
+      <button class="wa-drawer__close" type="button" data-wa-drawer-close aria-label="关闭导航">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav class="wa-drawer__nav" aria-label="主导航">
+      <a href="/" aria-current="page">首页</a>
+      <a href="/docs/">文档</a>
+      <a href="/themes.html">主题</a>
+      <a href="/download.html">下载</a>
+      <a href="/about.html">关于</a>
+    </nav>
+  </div>
+</div>
 <main class="shell docs-layout" id="main-content">
 <aside class="docs-sidebar">
 <details class="docs-nav" open>
@@ -73,7 +106,7 @@
 </aside>
 <article class="doc-article">
 <header>
-<h1>从第一次输入开始
+<h1 class="wa-reveal">从第一次输入开始
 </h1>
 <p class="doc-lead">按任务找到安装、输入、词库、同步与语音说明。
 </p>
@@ -87,7 +120,7 @@
 </nav>
 </details>
 <section id="section-1">
-<h2>从哪里开始
+<h2 class="wa-reveal">从哪里开始
 </h2>
 <ul>
 <li>还没安装？先看 <a href="install-mac.html">安装 Mac 版</a> 或 <a href="install-ios.html">添加 iOS 键盘</a>。
@@ -104,7 +137,7 @@
 </ul>
 </section>
 <section id="section-2">
-<h2>选择你的平台
+<h2 class="wa-reveal">选择你的平台
 </h2>
 <div class="table-scroll">
 <table>
@@ -140,13 +173,13 @@
 </div>
 </section>
 <section id="section-3">
-<h2>这套文档怎么读
+<h2 class="wa-reveal">这套文档怎么读
 </h2>
 <p>每篇文档先说明适用平台，再给出设置位置、操作步骤和预期结果。Mac 版设置较多，iOS 版键盘与系统权限也有独立的说明。网页上的在线试打只用于体验 86 五笔查码，上屏和网站交互不会更改你设备上的输入法设置。
 </p>
 </section>
 <section id="section-4">
-<h2>先体验，再设置
+<h2 class="wa-reveal">先体验，再设置
 </h2>
 <p><a href="/#try">在线试打</a> 可以输入 <code>ggtt</code> 查找「五笔」，输入 <code>ltif</code> 查找「输入法」。想试外观，可打开 <a href="/themes.html">主题体验</a>。
 </p>
