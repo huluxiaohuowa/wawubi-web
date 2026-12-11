@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f8f6f3">
-<meta name="description" content="连接自己选择的兼容服务，按需补全、问字和翻译。">
+<meta name="description" content="按需润色、翻译与补全，管理联网模式和保护术语。">
 <link rel="canonical" href="https://wa-wubi.fuluwa.top/docs/cloud.html">
 <link rel="icon" href="/favicon.ico?v=20261119" sizes="any">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon-wa-wubi.png?v=20261119">
@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="/style.css?v=site-10">
 <link rel="stylesheet" href="/stories.css?v=2">
 <link rel="stylesheet" href="/site.css?v=3">
-<title>云联想、问字与翻译 · WA 五笔</title>
+<title>文字处理与云联想 · WA 五笔</title>
 <script src="/docs.js?v=1" defer></script>
 </head>
 <body>
@@ -76,7 +76,7 @@
 </h2>
 <a href="/docs/keys.html" data-doc-title="按键速查 候选选择、模式切换、词库编辑和设置入口的快捷键。">按键速查</a>
 <a href="/docs/input.html" data-doc-title="中英文与辅助输入 临时拼音、输入方案、日期金额、繁体和标点设置。">中英文与辅助输入</a>
-<a aria-current="page" href="/docs/cloud.html" data-doc-title="云联想、问字与翻译 连接服务商，按需补全、问字和翻译。">云联想、问字与翻译</a>
+<a aria-current="page" href="/docs/cloud.html" data-doc-title="文字处理与云联想 按需润色、翻译与补全，管理联网模式和保护术语。">文字处理与云联想</a>
 </section>
 <section class="docs-nav-group">
 <h2>个性化
@@ -104,8 +104,14 @@
 </nav>
 </details>
 </aside>
-<article class="doc-article"><header><h1 class="wa-reveal">云联想、问字与翻译</h1><p class="doc-lead">连接自己选择的兼容服务，按需补全、问字和翻译。</p><p class="doc-scope">适用 Mac</p></header><details class="doc-toc-inline"><summary>本页内容</summary><nav aria-label="本页目录"><a href="#setup">填写服务配置</a><a href="#predict">按需开启云联想</a><a href="#ask">问字与翻译选中文字</a><a href="#glosses">为语言学习补充译词</a><a href="#troubleshoot">没有返回结果时</a></nav></details><section id="setup"><h2 class="wa-reveal">填写服务配置</h2><p>云联想默认关闭。在输入法菜单打开「设置 → 云联想」，填写服务商提供的 OpenAI 兼容 API 基础地址、模型 ID 和 API Key。需要翻译时填写目标语言，最后点击「保存设置」。</p><figure class="doc-operation"><a href="/images/docs/cloud-settings.webp" aria-label="查看大图：云联想设置，包含服务地址、模型、密钥及翻译目标语言"><img src="/images/docs/cloud-settings.webp" alt="云联想设置，包含服务地址、模型、密钥及翻译目标语言" width="1468" height="1142" loading="lazy" decoding="async"></a><figcaption>步骤 1：填写服务商配置。截图中的地址、模型和密钥留空，需使用你自己的配置 · 点击图片查看大图</figcaption></figure><p>API Key 保存在本机钥匙串。服务商的额度与计费由服务商管理，WA 五笔不提供模型账户。</p></section><section id="predict"><h2 class="wa-reveal">按需开启云联想</h2><ol><li>勾选「启用云联想」并保存设置。</li><li>在文本框中输入五笔或拼音，稍作停顿。</li><li>有返回结果时，云端建议会进入候选列表，按通常的选字方式上屏。</li></ol><p>启用后，停顿时可能发送当前五笔或拼音候选，以及本输入框内刚由 WA 五笔上屏的文字。使用前请确认愿意将这些内容发送给所选服务商。</p></section><section id="ask"><h2 class="wa-reveal">问字与翻译选中文字</h2><ol><li>需要问字时，从输入法菜单选择「问字…」，填写问题后提交。</li><li>需要翻译时，先在当前应用中选中文字，再从输入法菜单选择「翻译选中文字…」。</li><li>查看返回结果。翻译目标语言使用云联想设置中的选项。</li></ol><p>问字和翻译只发送你手动提交的文字。未选中文字时，先选择一段文本再试。</p></section><section id="glosses"><h2 class="wa-reveal">为语言学习补充译词</h2><p>先在「设置 → 外观」开启语言学习，再在本页勾选「为语言学习提供云端译词」。缺少本地释义的候选会交给服务商翻译。完整说明与候选窗示例见 <a href="/docs/language-learning.html">语言学习</a>。</p></section><section id="troubleshoot"><h2 class="wa-reveal">没有返回结果时</h2><ul><li>确认已经保存配置，服务地址与模型名称符合服务商要求。</li><li>检查 API Key、可用额度和网络连接。</li><li>先用简短且不含私人信息的文字测试。</li><li>如果不需要云端候选，可关闭「启用云联想」。日常本地五笔查码仍可使用。</li></ul><p>网络使用范围见 <a href="/docs/data.html">隐私与数据边界</a>。</p></section><nav class="doc-pagination" aria-label="前后文档"><a href="/docs/input.html"><span>上一篇</span>中英文与辅助输入</a><a href="/docs/appearance.html"><span>下一篇</span>外观与候选顺序</a></nav></article>
-<aside class="doc-toc"><nav aria-label="本页目录"><h2>本页内容</h2><a href="#setup">填写服务配置</a><a href="#predict">按需开启云联想</a><a href="#ask">问字与翻译选中文字</a><a href="#glosses">为语言学习补充译词</a><a href="#troubleshoot">没有返回结果时</a></nav></aside>
+<article class="doc-article"><header><h1 class="wa-reveal">文字处理与云联想</h1><p class="doc-lead">选中文字，按需润色或翻译，预览后确认替换。</p><p class="doc-scope">适用 Mac</p></header><details class="doc-toc-inline"><summary>本页内容</summary><nav aria-label="本页目录"><a href="#setup">填写服务配置</a><a href="#predict">选择联网模式</a><a href="#ask">润色、翻译与撤销</a><a href="#terms">保护术语</a><a href="#glosses">候选译词</a><a href="#troubleshoot">无法处理或替换时</a></nav></details>
+<section id="setup"><h2 class="wa-reveal">填写服务配置</h2><p>在输入法菜单打开「设置 → 文字服务」，填写 OpenAI 兼容 API 基础地址、模型 ID 和 API Key，并设置翻译目标语言，点击「保存设置」。API Key 保存在本机钥匙串，请求直接发送至所选服务商，WA 五笔不提供模型账户。也可连接本机的 OpenAI 兼容服务，例如 <code>http://127.0.0.1:1234/v1</code>。</p></section>
+<section id="predict"><h2 class="wa-reveal">选择联网模式</h2><ul><li><strong>关闭</strong>：不调用文字服务，本地五笔照常使用。</li><li><strong>仅手动</strong>：可使用问字、润色和翻译，不自动发送候选、输入上下文或云端译词。</li><li><strong>手动与自动</strong>：另允许输入停顿时发送当前五笔或拼音候选，以及同一输入框内刚由 WA 五笔上屏的最多 80 个字符。返回建议进入候选列表，按通常的选字方式上屏。</li></ul><p>默认关闭。升级前已开启云联想的设备保留为「手动与自动」，可随时改为「仅手动」。更改后请保存设置。</p></section>
+<section id="ask"><h2 class="wa-reveal">润色、翻译与撤销</h2><ol><li>在可编辑输入框中选中一段文字，长度为 1–1500 个 UTF-16 字符（部分表情计作两个）。</li><li>从 WA 五笔输入法菜单选择「润色选中文字…」或「翻译选中文字…」。润色保持原意和中英文搭配，翻译使用设置中的目标语言。</li><li>核对预览窗中的原文和服务地址，点击「开始润色」或「开始翻译」。仅发送选中文字，保护内容以占位符代替，不发送前后文。</li><li>查看结果，点击「替换选中文字」应用，或「复制结果」自行粘贴；关闭预览窗则保留原文。</li><li>替换后，在继续输入前点击「撤销替换」，或从输入法菜单选择「撤销文字替换」，恢复原文。</li></ol><figure class="doc-operation"><a href="/images/docs/text-action-preview.png" aria-label="查看大图：润色原文与发送范围预览"><img src="/images/docs/text-action-preview.png" alt="润色预览窗显示原文、结果区域、发送范围和操作按钮" width="1232" height="1160" loading="lazy" decoding="async"></a><figcaption>点击开始前可核对原文和服务地址；结果返回后再确认替换。</figcaption></figure><p>预览窗不会抢走原输入框焦点。输入、选区、焦点或服务设置改变时会停止替换；关闭窗口会取消请求。撤销前也会检查文字和光标，避免覆盖新内容。预览内容只保留在本次会话，不加入词库或同步文件。</p><p>需要问字时，从输入法菜单选择「问字…」，输入字形、部件或读音描述后提交。</p></section>
+<section id="terms"><h2 class="wa-reveal">保护术语</h2><p>在「设置 → 文字服务 → 保护术语」每行填写一项，例如产品名称、项目名或固定缩写，保存后润色和翻译共用。匹配区分大小写，英文按完整词匹配；术语仅存本机，最多 200 项、共 8000 个 UTF-16 字符。</p><p>术语、自动识别的数字、网址、邮箱、常见路径、部分代码标识符及反引号代码会在本地替换为占位符，返回后校验并还原。缺失、重复或损坏的占位符会导致本次结果被拒绝，原文不变。建议把代码放在反引号内；这些规则并非完整的敏感信息检测，不应依赖它们识别所有秘密。</p></section>
+<section id="glosses"><h2 class="wa-reveal">候选译词</h2><p>在「设置 → 外观」开启语言学习后，内置英语释义可离线显示。「仅手动」模式仍可使用离线释义。在「手动与自动」模式勾选「为语言学习提供云端译词」后，缺少本地释义的候选才会发送给服务商。详见 <a href="/docs/language-learning.html">语言学习</a>。</p></section>
+<section id="troubleshoot"><h2 class="wa-reveal">无法处理或替换时</h2><ul><li>确认配置已保存，服务地址、模型、额度和网络可用；网络失败时原文不变。</li><li>请在支持读取选区的可编辑输入框中选择文字，不支持的应用会提示重新选择。安全输入状态下不处理文字。</li><li>处理期间继续输入、移动选区或切换输入框会停止替换，请重新选择文字再试。</li><li>如果应用未确认替换或撤销结果，请检查原文，使用该应用的撤销功能；也可复制结果自行粘贴。</li><li>服务返回截断结果，或保护内容校验失败时，不允许替换。可缩短选区后重试。</li></ul><p>数据发送和服务商留存边界见 <a href="/docs/data.html">隐私与数据边界</a>。</p></section><nav class="doc-pagination" aria-label="前后文档"><a href="/docs/input.html"><span>上一篇</span>中英文与辅助输入</a><a href="/docs/appearance.html"><span>下一篇</span>外观与候选顺序</a></nav></article>
+<aside class="doc-toc"><nav aria-label="本页目录"><h2>本页内容</h2><a href="#setup">填写服务配置</a><a href="#predict">选择联网模式</a><a href="#ask">润色、翻译与撤销</a><a href="#glosses">为语言学习补充译词</a><a href="#troubleshoot">无法处理或替换时</a></nav></aside>
 </main>
 <footer class="shell footer"><a href="/" class="wordmark"><img src="/logo.png" width="36" height="36" alt=""> WA 五笔</a>
 <div class="site-footer-links"><a href="https://beian.miit.gov.cn/">APP 备案号：粤ICP备2026195367号-2A</a><a href="/docs/">使用文档</a><a href="/privacy.html">隐私政策</a><a href="https://github.com/huluxiaohuowa/wa-wubi/issues">反馈问题</a><a href="https://github.com/huluxiaohuowa/wa-wubi">GitHub</a>
